@@ -37,7 +37,7 @@ class CountryInfoApp{
             this.hideError();
             this.clearResults();
             
-            const response = await fetch(`${this.apiBaseUrl}/name/${countryName}`);
+            const response = await fetch(`${this.apiBaseUrl}/name/${countryName }?fullText=true`);
 
             if(!response.ok){
                 if(response.status === 404){
@@ -137,12 +137,15 @@ class CountryInfoApp{
     }
     
     showLoading(){
+        this.loadingSpinner.classList.remove("hidden");
+        this.hideError();
         this.loadingSpinner.style.display ='block';
         this.searchBtn.disabled = true;
         this.countryInput.disabled = true;
     }
 
     hideLoading(){
+        this.loadingSpinner.classList.add("hidden");
         this.loadingSpinner.style.display ='none';
         this.searchBtn.disabled = false;
         this.countryInput.disabled = false;

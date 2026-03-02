@@ -1,5 +1,6 @@
 .spinner{
     animation: spin 1s linear infinite;
+    color: yellow;
 
 }
 
@@ -10,10 +11,12 @@
 
 .country-card{
     background-color: lavender;
+    border: 10px solid purple;
 }
 
 .border-grid{
     display:grid;
+   
 }
 
 .error{
@@ -30,13 +33,33 @@ h1{
 }
 
 .bordering-countries{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 1px;
     color: gray;
 }
 
 .error-message{
     color:black;
+     font-style: italic;
 }
 
-.loading message{
+.loading-message{
     font-style: italic;
+}
+
+img{
+    width: 250px;
+    height:auto;
+    border: 5px sold black;
+}
+
+h3{
+    font-family: sans-serif;
+    font-size:38px;
+}
+
+p{
+    font-family: sans-serif;
+    font-size: 20px;
 }
