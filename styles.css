@@ -1,5 +1,6 @@
 .spinner{
     animation: spin 1s linear infinite;
+
 }
 
 @keyframes spin{
@@ -8,7 +9,7 @@
 }
 
 .country-card{
-    background-color: aqua;
+    background-color: lavender;
 }
 
 .border-grid{
@@ -21,4 +22,21 @@
 
 .hidden{
     display:none;
+}
+
+h1{
+    font-family: sans-serif;
+    font-size: 58px;
+}
+
+.bordering-countries{
+    color: gray;
+}
+
+.error-message{
+    color:black;
+}
+
+.loading message{
+    font-style: italic;
 }

@@ -12,7 +12,7 @@ class CountryInfoApp{
         this.countryInfo = document.getElementById('country-info');
         this.borderingCountries = document.getElementById('bordering-countries');
 
-        // ❌ Removed broken duplicate event listener
+       
 
         this.searchBtn.addEventListener('click', () => this.handleSearch());
 
@@ -87,7 +87,7 @@ class CountryInfoApp{
             <h3>Bordering Countries</h3>
             <div class="border-loading">Loading neighbouring countries...</div>`;
 
-            // ✅ Fixed map + then
+           
             const borderPromises = borderCodes.map(code =>
                 fetch(`${this.apiBaseUrl}/alpha/${code}`)
                     .then(res => res.json())
@@ -115,7 +115,7 @@ class CountryInfoApp{
             return;
         }
 
-        // ✅ Fixed countryData + map logic
+       
         const borderCountriesHTML = borderCountries.map(country => {
 
             const countryData = Array.isArray(country) ? country[0] : country;
@@ -148,7 +148,7 @@ class CountryInfoApp{
         this.countryInput.disabled = false;
     }
 
-    // ✅ Fixed missing parameter
+    
     showError(message){
         this.errorMessage.textContent = message;
         this.errorMessage.style.display = 'block';
